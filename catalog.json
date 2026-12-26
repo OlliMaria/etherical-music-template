@@ -1,0 +1,9 @@
+{
+  "title": "My Music",
+  "artist": "Your Name",
+  "base": "https://YOUR-PUBLIC-BUCKET-URL/mp3/",
+  "albums": [
+    {"id":"first-album","title":"First Album","sub":"A short subtitle","year":2026,"cover":"first-album/cover.jpg",
+     "tracks":[{"title":"Track One","file":"first-album/01.mp3","dur":200},{"title":"Track Two","file":"first-album/02.mp3","dur":240}]}
+  ]
+}
